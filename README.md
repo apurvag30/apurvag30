@@ -5,10 +5,6 @@
 
 - 🌱 I’m currently learning **Python, Data Structures & Algorithms (DSA), HTML and CSS**
 
-- 👯 I’m looking to collaborate on **Beginner-friendly projects and learning opportunities**
-
-- 🤝 I’m looking for help with **Programming, Python and problem-solving**
-
 - 💬 Ask me about **Python, DSA and my learning journey**
 
 - 📫 How to reach me **apurvaghumare13@gmail.com**
