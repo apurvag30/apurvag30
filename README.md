@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Apurva</h1>
+<h3 align="center">AI & DS Student | Learning and Exploring Technology 💻</h3>
 
-<!--
-**apurvag30/apurvag30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on **Learning and building new projects**
 
-Here are some ideas to get you started:
+- 🌱 I’m currently learning **Python, Data Structures & Algorithms (DSA), HTML and CSS**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 👯 I’m looking to collaborate on **Beginner-friendly projects and learning opportunities**
+
+- 🤝 I’m looking for help with **Programming, Python and problem-solving**
+
+- 💬 Ask me about **Python, DSA and my learning journey**
+
+- 📫 How to reach me **apurvaghumare13@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+</p>
